@@ -4,6 +4,9 @@ Explore prompts. Watch tokens happen.
 
 A clean, dark-themed web interface for testing prompts, tuning generation parameters, analyzing prompt structure in real time, and monitoring speed and token usage through direct [Groq](https://groq.com/) API calls.
 
+## website link
+https://saipraneeth63.github.io/LLM_PLAYGROUND/
+
 ## ✨ Features
 
 ### Request & Model Setup
